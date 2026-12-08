@@ -14,15 +14,15 @@ x install docfd
 
 ## Code insight
 
-Total: **15,722** lines of code across **87** files in the top 5 languages.
+Total: **15,785** lines of code across **87** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| OCaml | 15,543 | 130 | 1,119 | 79 |
+| OCaml | 15,606 | 122 | 1,125 | 79 |
 | Sh | 84 | 4 | 33 | 4 |
 | Makefile | 80 | 0 | 18 | 1 |
 | Python | 15 | 0 | 6 | 1 |
-| Markdown | 0 | 1,217 | 751 | 2 |
+| Markdown | 0 | 1,222 | 751 | 2 |
 
 ## Source
 
@@ -33,7 +33,7 @@ Total: **15,722** lines of code across **87** files in the top 5 languages.
 ## Release
 
 - **Latest**: `13.2.0` (2026-10-19)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-08
 - **Assets in release**: 4
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **15,722** lines of code across **87** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 118 · **Merged PRs**: 2 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 5 · **Commits**: 2674
+- **Releases**: 118 · **Merged PRs**: 2 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 5 · **Commits**: 2684
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 1 | 2 | 0 |
-| last60d | 2026-10-07 | 2 | 0 | 0 | 2 | 2 | 0 |
-| 90d | 2026-09-07 | 4 | 0 | 0 | 2 | 2 | 0 |
-| last180d | 2026-06-09 | 7 | 0 | 0 | 2 | 2 | 0 |
-| 360d | 2025-12-11 | 11 | 0 | 0 | 2 | 3 | 0 |
-| last720d | 2024-12-16 | 36 | 1 | 0 | 9 | 4 | 1209 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 1 | 2 | 35 |
+| last60d | 2026-10-09 | 2 | 0 | 0 | 2 | 2 | 108 |
+| 90d | 2026-09-09 | 3 | 0 | 0 | 2 | 2 | 143 |
+| last180d | 2026-06-11 | 7 | 0 | 0 | 2 | 2 | 295 |
+| 360d | 2025-12-13 | 11 | 0 | 0 | 2 | 3 | 473 |
+| last720d | 2024-12-18 | 36 | 1 | 0 | 9 | 4 | 1219 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for docfd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:58:02Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:57:39Z._
