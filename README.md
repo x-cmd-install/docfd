@@ -14,11 +14,11 @@ x install docfd
 
 ## Code insight
 
-Total: **15,785** lines of code across **87** files in the top 5 languages.
+Total: **15,790** lines of code across **87** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| OCaml | 15,606 | 122 | 1,125 | 79 |
+| OCaml | 15,611 | 122 | 1,126 | 79 |
 | Sh | 84 | 4 | 33 | 4 |
 | Makefile | 80 | 0 | 18 | 1 |
 | Python | 15 | 0 | 6 | 1 |
@@ -33,7 +33,7 @@ Total: **15,785** lines of code across **87** files in the top 5 languages.
 ## Release
 
 - **Latest**: `13.2.0` (2026-10-19)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-12
 - **Assets in release**: 4
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **15,785** lines of code across **87** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 118 · **Merged PRs**: 2 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 5 · **Commits**: 2685
+- **Releases**: 118 · **Merged PRs**: 2 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 5 · **Commits**: 2686
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 1 | 2 | 36 |
-| last60d | 2026-10-12 | 1 | 0 | 0 | 1 | 2 | 109 |
-| 90d | 2026-09-12 | 3 | 0 | 0 | 2 | 2 | 144 |
-| last180d | 2026-06-14 | 6 | 0 | 0 | 2 | 2 | 296 |
-| 360d | 2025-12-16 | 11 | 0 | 0 | 2 | 3 | 474 |
-| last720d | 2024-12-21 | 36 | 1 | 0 | 9 | 4 | 1215 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 1 | 2 | 37 |
+| last60d | 2026-10-13 | 1 | 0 | 0 | 1 | 2 | 110 |
+| 90d | 2026-09-13 | 3 | 0 | 0 | 2 | 2 | 145 |
+| last180d | 2026-06-15 | 6 | 0 | 0 | 2 | 2 | 297 |
+| 360d | 2025-12-17 | 11 | 0 | 0 | 2 | 3 | 475 |
+| last720d | 2024-12-22 | 36 | 1 | 0 | 9 | 4 | 1216 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for docfd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:39:32Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:19:47Z._
