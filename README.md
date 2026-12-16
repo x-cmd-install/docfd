@@ -48,12 +48,12 @@ Total: **15,865** lines of code across **87** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 1 | 41 |
-| last60d | 2026-10-16 | 1 | 0 | 0 | 1 | 2 | 44 |
-| 90d | 2026-09-16 | 3 | 0 | 0 | 2 | 2 | 152 |
-| last180d | 2026-06-18 | 6 | 0 | 0 | 2 | 2 | 303 |
-| 360d | 2025-12-20 | 11 | 0 | 0 | 2 | 3 | 482 |
-| last720d | 2024-12-25 | 36 | 1 | 0 | 9 | 4 | 1206 |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-17 | 1 | 0 | 0 | 1 | 2 | 0 |
+| 90d | 2026-09-17 | 3 | 0 | 0 | 2 | 2 | 0 |
+| last180d | 2026-06-19 | 6 | 0 | 0 | 2 | 2 | 0 |
+| 360d | 2025-12-21 | 11 | 0 | 0 | 2 | 3 | 0 |
+| last720d | 2024-12-26 | 36 | 1 | 0 | 9 | 4 | 1198 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for docfd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:46:13Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:35:49Z._
