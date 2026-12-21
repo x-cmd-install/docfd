@@ -32,7 +32,7 @@ Total: **15,879** lines of code across **87** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `13.2.0` (2026-10-19)
+- **Latest**: `13.3.0` (2026-12-20)
 - **Last commit**: 2026-12-20
 - **Assets in release**: 4
 
@@ -42,27 +42,27 @@ Total: **15,879** lines of code across **87** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 118 · **Merged PRs**: 2 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 5 · **Commits**: 2697
+- **Releases**: 119 · **Merged PRs**: 2 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 5 · **Commits**: 2698
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 45 |
-| last60d | 2026-10-21 | 0 | 0 | 0 | 1 | 2 | 48 |
-| 90d | 2026-09-21 | 3 | 0 | 0 | 2 | 2 | 155 |
-| last180d | 2026-06-23 | 6 | 0 | 0 | 2 | 2 | 307 |
-| 360d | 2025-12-25 | 11 | 0 | 0 | 2 | 3 | 486 |
-| last720d | 2024-12-30 | 36 | 1 | 0 | 9 | 4 | 1192 |
+| 30d | 2026-11-21 | 1 | 0 | 0 | 0 | 0 | 46 |
+| last60d | 2026-10-22 | 1 | 0 | 0 | 1 | 2 | 49 |
+| 90d | 2026-09-22 | 4 | 0 | 0 | 2 | 2 | 156 |
+| last180d | 2026-06-24 | 7 | 0 | 0 | 2 | 2 | 308 |
+| 360d | 2025-12-26 | 12 | 0 | 0 | 2 | 3 | 487 |
+| last720d | 2024-12-31 | 37 | 1 | 0 | 9 | 4 | 1193 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [13.2.0.tar.gz](https://github.com/darrenldl/docfd/releases/download/13.2.0/13.2.0.tar.gz) | 5.5 MiB | `native/unknown` |
-| [docfd-13.2.0-linux-arm.tar.gz](https://github.com/darrenldl/docfd/releases/download/13.2.0/docfd-13.2.0-linux-arm.tar.gz) | 5.1 MiB | `native/linux/arm` |
-| [docfd-13.2.0-linux.tar.gz](https://github.com/darrenldl/docfd/releases/download/13.2.0/docfd-13.2.0-linux.tar.gz) | 5.1 MiB | `native/unknown` |
-| [docfd-13.2.0-macos.tar.gz](https://github.com/darrenldl/docfd/releases/download/13.2.0/docfd-13.2.0-macos.tar.gz) | 3.1 MiB | `native/darwin/x64` |
+| [13.3.0.tar.gz](https://github.com/darrenldl/docfd/releases/download/13.3.0/13.3.0.tar.gz) | 5.5 MiB | `native/unknown` |
+| [docfd-13.3.0-linux-arm.tar.gz](https://github.com/darrenldl/docfd/releases/download/13.3.0/docfd-13.3.0-linux-arm.tar.gz) | 5.1 MiB | `native/linux/arm` |
+| [docfd-13.3.0-linux.tar.gz](https://github.com/darrenldl/docfd/releases/download/13.3.0/docfd-13.3.0-linux.tar.gz) | 5.1 MiB | `native/unknown` |
+| [docfd-13.3.0-macos.tar.gz](https://github.com/darrenldl/docfd/releases/download/13.3.0/docfd-13.3.0-macos.tar.gz) | 3.1 MiB | `native/darwin/x64` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for docfd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:30:05Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:03:56Z._
