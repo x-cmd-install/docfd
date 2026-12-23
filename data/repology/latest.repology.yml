@@ -2,8 +2,8 @@
   srcname: docfd-bin
   binname: docfd-bin
   visiblename: docfd-bin
-  version: 13.2.0
-  origversion: 13.2.0-1
+  version: 13.3.0
+  origversion: 13.3.0-1
   status: newest
   summary: TUI multiline fuzzy document finder
   maintainers:
@@ -11,6 +11,17 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: docfd
+  visiblename: docfd
+  version: 12.3.2
+  origversion: null
+  status: outdated
+  summary: TUI multiline fuzzy document finder
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: docfd
   visiblename: docfd
   version: 12.3.2
