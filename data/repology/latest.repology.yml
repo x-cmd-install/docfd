@@ -1,3 +1,15 @@
+- repo: vaur
+  srcname: docfd-bin
+  binname: docfd-bin
+  visiblename: docfd-bin
+  version: 13.3.0
+  origversion: 13.3.0-1
+  status: newest
+  summary: TUI multiline fuzzy document finder
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
 - repo: aur
   srcname: docfd-bin
   binname: docfd-bin
