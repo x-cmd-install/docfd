@@ -48,12 +48,12 @@ Total: **15,883** lines of code across **87** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 0 | 0 | 0 | 2 | 44 |
-| last60d | 2026-10-28 | 1 | 0 | 0 | 2 | 3 | 52 |
-| 90d | 2026-09-28 | 4 | 0 | 0 | 3 | 3 | 146 |
-| last180d | 2026-06-30 | 7 | 0 | 0 | 3 | 3 | 311 |
-| 360d | 2026-01-01 | 12 | 0 | 0 | 3 | 4 | 490 |
-| last720d | 2025-01-06 | 37 | 1 | 0 | 10 | 5 | 1183 |
+| 30d | 2026-11-28 | 1 | 0 | 0 | 0 | 2 | 44 |
+| last60d | 2026-10-29 | 1 | 0 | 0 | 2 | 3 | 52 |
+| 90d | 2026-09-29 | 4 | 0 | 0 | 3 | 3 | 146 |
+| last180d | 2026-07-01 | 7 | 0 | 0 | 3 | 3 | 311 |
+| 360d | 2026-01-02 | 12 | 0 | 0 | 3 | 4 | 490 |
+| last720d | 2025-01-07 | 37 | 1 | 0 | 10 | 5 | 1180 |
 
 ## Release assets
 
@@ -64,6 +64,14 @@ Total: **15,883** lines of code across **87** files in the top 5 languages.
 | [docfd-13.3.0-linux.tar.gz](https://github.com/darrenldl/docfd/releases/download/13.3.0/docfd-13.3.0-linux.tar.gz) | 5.1 MiB | `native/unknown` |
 | [docfd-13.3.0-macos.tar.gz](https://github.com/darrenldl/docfd/releases/download/13.3.0/docfd-13.3.0-macos.tar.gz) | 3.1 MiB | `native/darwin/x64` |
 
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/docfd). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `12.3.2` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for docfd lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `docfd` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +81,4 @@ Install metadata for docfd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:19:46Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:13:19Z._
